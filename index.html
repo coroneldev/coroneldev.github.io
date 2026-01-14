@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Reynaldo Coronel Lazo | Ingeniero de Sistemas</title>
+
+  <!-- FUENTE PROFESIONAL -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CHART JS -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <style>
+    :root {
+      --primary:#0f172a;
+      --secondary:#1e293b;
+      --accent:#2563eb;
+      --bg:#f8fafc;
+      --text:#334155;
+    }
+
+    * {
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    body {
+      background:var(--bg);
+      color:var(--text);
+      line-height:1.6;
+    }
+
+    header {
+      background:linear-gradient(135deg, var(--primary), var(--secondary));
+      color:white;
+      padding:4rem 2rem;
+      text-align:center;
+    }
+
+    header h1 {
+      font-size:2.8rem;
+      font-weight:700;
+    }
+
+    header h2 {
+      margin-top:.5rem;
+      font-weight:400;
+      color:#cbd5f5;
+    }
+
+    header p {
+      margin-top:1.5rem;
+      max-width:800px;
+      margin-inline:auto;
+    }
+
+    section {
+      max-width:1100px;
+      margin:3rem auto;
+      padding:0 2rem;
+    }
+
+    h3 {
+      font-size:1.8rem;
+      margin-bottom:1rem;
+      color:var(--primary);
+    }
+
+    .card {
+      background:white;
+      border-radius:12px;
+      padding:1.8rem;
+      margin-bottom:1.5rem;
+      box-shadow:0 10px 25px rgba(0,0,0,.06);
+      transition:transform .3s;
+    }
+
+    .card:hover {
+      transform:translateY(-4px);
+    }
+
+    ul {
+      margin-left:1.2rem;
+    }
+
+    li {
+      margin-bottom:.5rem;
+    }
+
+    .grid {
+      display:grid;
+      grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+      gap:1.5rem;
+    }
+
+    footer {
+      background:var(--primary);
+      color:white;
+      text-align:center;
+      padding:1.5rem;
+      margin-top:4rem;
+    }
+
+    a {
+      color:var(--accent);
+      text-decoration:none;
+      font-weight:500;
+    }
+
+    .contact p {
+      margin:.4rem 0;
+    }
+
+    canvas {
+      max-width:600px;
+      margin:auto;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Reynaldo Coronel Lazo</h1>
+  <h2>Ingeniero de Sistemas · Full Stack · Arquitectura · Seguridad</h2>
+  <p>
+    Desarrollo de soluciones empresariales e institucionales basadas en software libre,
+    con enfoque en arquitectura, seguridad de la información y despliegue en entornos productivos.
+  </p>
+</header>
+
+<section>
+  <h3>Perfil Profesional</h3>
+  <div class="card">
+    Ingeniero de Sistemas y Licenciado en Informática (UMSA), con Maestría en Seguridad de la Información (EMI – fase final).
+    Amplia experiencia en desarrollo Full Stack, arquitectura de software, gestión de proyectos y liderazgo técnico.
+    Especializado en soluciones seguras, escalables y orientadas al negocio para instituciones públicas y privadas.
+  </div>
+</section>
+
+<section>
+  <h3>Formación Académica</h3>
+  <div class="grid">
+    <div class="card">
+      <strong>Licenciatura en Informática</strong><br>
+      Mención Ingeniería de Sistemas<br>
+      Universidad Mayor de San Andrés
+    </div>
+    <div class="card">
+      <strong>Maestría en Seguridad de la Información</strong><br>
+      Escuela Militar de Ingeniería (EMI)<br>
+      <em>Fase final – elaboración de tesis</em>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h3>Experiencia Profesional</h3>
+  <div class="card">
+    <strong>Ministerio de Hidrocarburos y Energías / ENDE / COFADENA / UPEA / UMSA / SEDES</strong>
+    <ul>
+      <li>Desarrollo de sistemas institucionales y empresariales</li>
+      <li>Project Manager y liderazgo técnico</li>
+      <li>Arquitectura, despliegue y mantenimiento de aplicaciones</li>
+      <li>Implementación de plataformas académicas y administrativas</li>
+      <li>Gestión de infraestructura y servidores</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h3>Tecnologías y Nivel de Dominio</h3>
+  <canvas id="skillsChart"></canvas>
+</section>
+
+<section>
+  <h3>Áreas de Especialización</h3>
+  <div class="grid">
+    <div class="card">
+      <strong>Backend</strong>
+      <ul>
+        <li>Java (Spring, Spring Boot, Hibernate, JSF)</li>
+        <li>PHP (Laravel, CodeIgniter, Yii, CakePHP)</li>
+        <li>Node.js (NestJS)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Frontend</strong>
+      <ul>
+        <li>HTML5, CSS3, JavaScript</li>
+        <li>Angular, Vue.js, Vuetify</li>
+        <li>Microfrontend (single-spa)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Infraestructura & DevOps</strong>
+      <ul>
+        <li>Linux, Windows Server</li>
+        <li>Docker, CI/CD</li>
+        <li>Virtualización (Proxmox, VMware)</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <strong>Seguridad</strong>
+      <ul>
+        <li>OWASP Top 10</li>
+        <li>Control de accesos y cifrado</li>
+        <li>Hardening de servidores</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="contact">
+  <h3>Contacto</h3>
+  <p>Email: <strong>rcoronellazo@gmail.com</strong></p>
+  <p>GitHub: <a href="https://github.com/coroneldev" target="_blank">github.com/coroneldev</a></p>
+  <p>LinkedIn: <a href="https://www.linkedin.com/in/reynaldo-coronel-lazo-67a05b264/" target="_blank">LinkedIn</a></p>
+</section>
+
+<footer>
+  © 2026 Reynaldo Coronel Lazo · Portafolio Profesional
+</footer>
+
+<script>
+  const ctx = document.getElementById('skillsChart');
+  new Chart(ctx, {
+    type: 'radar',
+    data: {
+      labels: ['Java', 'PHP', 'Frontend', 'Bases de Datos', 'Arquitectura', 'Seguridad', 'DevOps'],
+      datasets: [{
+        label: 'Nivel de Dominio',
+        data: [90, 90, 85, 90, 88, 85, 80],
+        backgroundColor: 'rgba(37, 99, 235, 0.2)',
+        borderColor: 'rgba(37, 99, 235, 1)',
+        borderWidth: 2
+      }]
+    },
+    options: {
+      scales: {
+        r: {
+          suggestedMin: 0,
+          suggestedMax: 100
+        }
+      }
+    }
+  });
+</script>
+
+</body>
+</html>
